@@ -1,0 +1,1238 @@
+case_id,field,original_value,supplementary_value,decision
+CC-2023-10071,district,Weybridge,Calder Central,supplementary
+CC-2023-10135,closure_date,2024-01-06 00:00:00,,original fallback (supplementary blank)
+CC-2023-10224,category,expedited - urgent,Expedited,supplementary
+CC-2023-10239,category,rush,Expedited,supplementary
+CC-2023-10303,category,std.,Standard,supplementary
+CC-2023-10406,category,annual review,Review,supplementary
+CC-2023-10482,category,std,Standard,supplementary
+CC-2023-10486,category,standard - no issues,Standard,supplementary
+CC-2023-10580,category,standard,Expedited,supplementary
+CC-2023-10654,category,normal,Standard,supplementary
+CC-2023-10760,category,std,Standard,supplementary
+CC-2023-10804,district,Northgate,Weybridge,supplementary
+CC-2023-10804,category,standard - no issues,Standard,supplementary
+CC-2023-10846,closure_date,2024-01-08 00:00:00,,original fallback (supplementary blank)
+CC-2023-10919,district,Calder Central,Weybridge,supplementary
+CC-2023-10997,category,std.,Standard,supplementary
+CC-2023-11066,category,standard - no issues,Standard,supplementary
+CC-2023-11134,category,std.,Standard,supplementary
+CC-2023-11142,category,standard,Appeal,supplementary
+CC-2023-11194,category,rush,Expedited,supplementary
+CC-2023-11262,category,urgent,Expedited,supplementary
+CC-2023-11313,category,rush,Expedited,supplementary
+CC-2023-11413,category,complex case,Complex,supplementary
+CC-2023-11464,district,Calder Central,Weybridge,supplementary
+CC-2023-11482,district,Calder Central,Weybridge,supplementary
+CC-2023-11526,closure_date,2024-02-02 00:00:00,,original fallback (supplementary blank)
+CC-2023-11579,category,normal,Standard,supplementary
+CC-2023-11603,district,Northgate,Weybridge,supplementary
+CC-2023-11603,category,routine,Standard,supplementary
+CC-2023-11805,closure_date,2024-07-01 00:00:00,2023-11-16,supplementary
+CC-2023-11890,category,12 month review,Review,supplementary
+CC-2023-12011,category,normal,Standard,supplementary
+CC-2023-12069,category,annual review,Review,supplementary
+CC-2023-12078,category,appeals,Appeal,supplementary
+CC-2023-12087,district,Weybridge,Calder Central,supplementary
+CC-2023-12091,category,std.,Standard,supplementary
+CC-2023-12173,category,routine,Standard,supplementary
+CC-2023-12210,category,std,Standard,supplementary
+CC-2023-12281,category,std,Standard,supplementary
+CC-2023-12506,district,Northgate,Weybridge,supplementary
+CC-2023-12528,closure_date,2024-07-01 00:00:00,2023-11-05,supplementary
+CC-2023-12534,category,routine,Standard,supplementary
+CC-2023-12575,category,std,Standard,supplementary
+CC-2023-12632,category,rev,Review,supplementary
+CC-2023-12733,category,appeal - panel,Appeal,supplementary
+CC-2023-12738,category,standard case,Standard,supplementary
+CC-2023-12801,category,rev,Review,supplementary
+CC-2023-12840,category,routine,Standard,supplementary
+CC-2023-12866,category,complex case,Complex,supplementary
+CC-2023-12911,category,rev,Review,supplementary
+CC-2023-13155,district,Weybridge,Calder Central,supplementary
+CC-2023-13181,category,rev,Review,supplementary
+CC-2023-13271,district,Calder Central,Weybridge,supplementary
+CC-2023-13271,closure_date,2024-07-01 00:00:00,2024-01-22,supplementary
+CC-2023-13271,category,standard,Review,supplementary
+CC-2023-13310,category,rev,Review,supplementary
+CC-2023-13331,category,standard case,Standard,supplementary
+CC-2023-13418,category,standard,Complex,supplementary
+CC-2023-13451,closure_date,2024-07-01 00:00:00,2023-11-02,supplementary
+CC-2023-13451,category,standard case,Standard,supplementary
+CC-2023-13529,category,appeal,Review,supplementary
+CC-2023-13549,closure_date,2024-07-01 00:00:00,2024-02-29,supplementary
+CC-2023-13571,category,expedited - urgent,Expedited,supplementary
+CC-2023-13615,district,Northgate,Weybridge,supplementary
+CC-2023-13735,category,multi-agency,Complex,supplementary
+CC-2023-13761,category,urgent,Expedited,supplementary
+CC-2023-13835,category,standard - no issues,Standard,supplementary
+CC-2023-13840,category,cmplx,Complex,supplementary
+CC-2023-14129,district,Calder Central,Weybridge,supplementary
+CC-2023-14301,district,Northgate,Weybridge,supplementary
+CC-2023-14608,category,std,Standard,supplementary
+CC-2023-14825,category,standard case,Standard,supplementary
+CC-2023-14942,category,normal,Standard,supplementary
+CC-2023-15027,district,Calder Central,Weybridge,supplementary
+CC-2023-15027,category,standard case,Standard,supplementary
+CC-2023-15044,category,standard,Review,supplementary
+CC-2023-15044,category,standard,Review,supplementary
+CC-2023-15051,category,normal,Standard,supplementary
+CC-2023-15299,category,periodic review,Review,supplementary
+CC-2023-15351,district,Northgate,Weybridge,supplementary
+CC-2023-15351,closure_date,2024-07-01 00:00:00,2023-10-11,supplementary
+CC-2023-15351,category,standard - no issues,Standard,supplementary
+CC-2023-15368,closure_date,2024-07-01 00:00:00,2023-12-22,supplementary
+CC-2023-15372,category,routine,Standard,supplementary
+CC-2023-15423,category,standard case,Standard,supplementary
+CC-2023-15496,closure_date,2024-07-01 00:00:00,2023-12-08,supplementary
+CC-2023-15519,category,fast track,Expedited,supplementary
+CC-2023-15611,category,multi-agency,Complex,supplementary
+CC-2023-15658,category,expedited - urgent,Expedited,supplementary
+CC-2023-15742,district,Weybridge,Calder Central,supplementary
+CC-2023-15775,category,standard,Review,supplementary
+CC-2023-16028,category,exp,Expedited,supplementary
+CC-2023-16045,closure_date,2024-07-01 00:00:00,2023-10-13,supplementary
+CC-2023-16117,category,std.,Standard,supplementary
+CC-2023-16159,category,std,Standard,supplementary
+CC-2023-16329,category,periodic review,Review,supplementary
+CC-2023-16348,district,Weybridge,Calder Central,supplementary
+CC-2023-16353,district,Calder Central,Weybridge,supplementary
+CC-2023-16384,closure_date,2024-07-01 00:00:00,2023-11-17,supplementary
+CC-2023-16395,category,routine,Standard,supplementary
+CC-2023-16453,category,routine,Standard,supplementary
+CC-2023-16751,closure_date,2023-12-23 00:00:00,,original fallback (supplementary blank)
+CC-2023-16854,category,exp,Expedited,supplementary
+CC-2023-16916,category,complex (referred),Complex,supplementary
+CC-2023-16928,district,Calder Central,Weybridge,supplementary
+CC-2023-16996,district,Calder Central,Weybridge,supplementary
+CC-2023-17043,closure_date,2024-07-01 00:00:00,2024-04-12,supplementary
+CC-2023-17083,category,app,Appeal,supplementary
+CC-2023-17125,category,normal,Standard,supplementary
+CC-2023-17125,category,normal,Standard,supplementary
+CC-2023-17165,district,Calder Central,Weybridge,supplementary
+CC-2023-17261,category,normal,Standard,supplementary
+CC-2023-17272,closure_date,2024-07-01 00:00:00,2023-12-29,supplementary
+CC-2023-17316,category,appeals,Appeal,supplementary
+CC-2023-17326,district,Calder Central,Weybridge,supplementary
+CC-2023-17326,category,routine,Standard,supplementary
+CC-2023-17363,category,cmplx,Review,supplementary
+CC-2023-17370,category,standard case,Standard,supplementary
+CC-2023-17378,category,panel appeal,Appeal,supplementary
+CC-2023-17398,category,standard - no issues,Standard,supplementary
+CC-2023-17445,category,std,Standard,supplementary
+CC-2023-17524,category,cmplx,Complex,supplementary
+CC-2023-17531,category,standard,Appeal,supplementary
+CC-2023-17531,category,standard,Appeal,supplementary
+CC-2023-17535,category,cmplx,Complex,supplementary
+CC-2023-17614,category,std,Standard,supplementary
+CC-2023-17764,category,std.,Standard,supplementary
+CC-2023-17967,closure_date,2023-09-28 00:00:00,,original fallback (supplementary blank)
+CC-2023-18063,district,Weybridge,Calder Central,supplementary
+CC-2023-18089,closure_date,2024-07-01 00:00:00,2023-12-06,supplementary
+CC-2023-18089,category,std.,Standard,supplementary
+CC-2023-18177,closure_date,2024-07-01 00:00:00,2023-11-18,supplementary
+CC-2023-18242,closure_date,2023-12-13 00:00:00,,original fallback (supplementary blank)
+CC-2023-18322,closure_date,2024-07-01 00:00:00,2023-10-04,supplementary
+CC-2023-18322,category,normal,Standard,supplementary
+CC-2023-18353,district,Northgate,Weybridge,supplementary
+CC-2023-18366,category,review,Standard,supplementary
+CC-2023-18385,category,routine,Standard,supplementary
+CC-2023-18400,district,Weybridge,Calder Central,supplementary
+CC-2023-18419,category,standard - no issues,Standard,supplementary
+CC-2023-18664,category,normal,Standard,supplementary
+CC-2023-18738,category,standard case,Standard,supplementary
+CC-2023-18908,category,urgent,Expedited,supplementary
+CC-2023-18952,category,periodic review,Review,supplementary
+CC-2023-19173,district,Calder Central,Weybridge,supplementary
+CC-2023-19173,category,standard - no issues,Standard,supplementary
+CC-2023-19191,category,multi-agency,Complex,supplementary
+CC-2023-19273,category,std.,Appeal,supplementary
+CC-2023-19331,category,review,Appeal,supplementary
+CC-2023-19334,category,std.,Standard,supplementary
+CC-2023-19388,category,std,Standard,supplementary
+CC-2023-19485,category,std.,Standard,supplementary
+CC-2023-19486,category,rev,Review,supplementary
+CC-2023-19516,category,standard - no issues,Standard,supplementary
+CC-2023-19567,category,complex - multi agency,Complex,supplementary
+CC-2023-19614,category,normal,Standard,supplementary
+CC-2023-19648,category,periodic review,Review,supplementary
+CC-2023-19716,category,12 month review,Review,supplementary
+CC-2023-19756,closure_date,2024-07-01 00:00:00,2024-01-15,supplementary
+CC-2023-19849,closure_date,2024-07-01 00:00:00,2023-10-29,supplementary
+CC-2023-19850,district,Calder Central,Weybridge,supplementary
+CC-2023-19850,closure_date,2024-01-24 00:00:00,,original fallback (supplementary blank)
+CC-2023-19929,category,normal,Standard,supplementary
+CC-2023-19999,district,Calder Central,Weybridge,supplementary
+CC-2023-20060,district,Calder Central,Weybridge,supplementary
+CC-2023-20060,category,standard case,Standard,supplementary
+CC-2023-20092,district,Northgate,Weybridge,supplementary
+CC-2023-20092,category,expedite,Review,supplementary
+CC-2023-20096,category,app,Appeal,supplementary
+CC-2023-20144,category,expedite,Expedited,supplementary
+CC-2023-20154,category,routine,Standard,supplementary
+CC-2023-20155,closure_date,2024-07-01 00:00:00,2023-12-03,supplementary
+CC-2023-20155,category,std,Standard,supplementary
+CC-2023-20220,category,appeal - panel,Appeal,supplementary
+CC-2023-20253,category,rev,Review,supplementary
+CC-2023-20282,category,routine,Standard,supplementary
+CC-2023-20308,district,Calder Central,Weybridge,supplementary
+CC-2023-20370,category,complex - multi agency,Complex,supplementary
+CC-2023-20405,closure_date,2023-07-31 00:00:00,,original fallback (supplementary blank)
+CC-2023-20513,category,cmplx,Complex,supplementary
+CC-2023-20559,category,normal,Standard,supplementary
+CC-2023-20583,category,complex (referred),Complex,supplementary
+CC-2023-20636,district,Northgate,Weybridge,supplementary
+CC-2023-20636,category,fast track,Expedited,supplementary
+CC-2023-20655,category,normal,Standard,supplementary
+CC-2023-20692,closure_date,2024-02-12 00:00:00,,original fallback (supplementary blank)
+CC-2023-20695,category,appeal,Review,supplementary
+CC-2023-20788,closure_date,2024-07-01 00:00:00,2023-12-15,supplementary
+CC-2023-20869,district,Northgate,Weybridge,supplementary
+CC-2023-20879,category,rush,Expedited,supplementary
+CC-2023-20920,category,panel appeal,Complex,supplementary
+CC-2023-21057,category,complex case,Complex,supplementary
+CC-2023-21085,category,routine,Standard,supplementary
+CC-2023-21091,category,complex - multi agency,Complex,supplementary
+CC-2023-21109,closure_date,2024-07-01 00:00:00,2024-03-23,supplementary
+CC-2023-21175,closure_date,2023-11-27 00:00:00,,original fallback (supplementary blank)
+CC-2023-21187,category,complex - multi agency,Complex,supplementary
+CC-2023-21232,category,expedite,Expedited,supplementary
+CC-2023-21285,category,normal,Standard,supplementary
+CC-2023-21388,category,annual review,Review,supplementary
+CC-2023-21426,district,Calder Central,Weybridge,supplementary
+CC-2023-21460,category,normal,Standard,supplementary
+CC-2023-21464,category,std,Standard,supplementary
+CC-2023-21470,closure_date,2024-07-01 00:00:00,2023-10-26,supplementary
+CC-2023-21482,category,normal,Standard,supplementary
+CC-2023-21483,closure_date,2024-07-01 00:00:00,2023-11-28,supplementary
+CC-2023-21573,category,standard,Appeal,supplementary
+CC-2023-21660,category,expedited - urgent,Expedited,supplementary
+CC-2023-21675,closure_date,2024-07-01 00:00:00,2023-08-19,supplementary
+CC-2023-21703,category,complex (referred),Complex,supplementary
+CC-2023-21892,category,multi-agency,Complex,supplementary
+CC-2023-21956,district,Calder Central,Weybridge,supplementary
+CC-2023-21982,category,12 month review,Review,supplementary
+CC-2023-22068,district,Calder Central,Weybridge,supplementary
+CC-2023-22074,closure_date,2024-07-01 00:00:00,2023-12-25,supplementary
+CC-2023-22133,category,routine,Standard,supplementary
+CC-2023-22137,closure_date,2024-07-01 00:00:00,2023-11-30,supplementary
+CC-2023-22155,closure_date,2024-07-01 00:00:00,2023-12-07,supplementary
+CC-2023-22214,category,expedited - urgent,Expedited,supplementary
+CC-2023-22428,closure_date,2023-11-22 00:00:00,,original fallback (supplementary blank)
+CC-2023-22555,district,Weybridge,Calder Central,supplementary
+CC-2023-22555,category,routine,Standard,supplementary
+CC-2023-22565,category,standard case,Standard,supplementary
+CC-2023-22738,closure_date,2024-07-01 00:00:00,2023-10-15,supplementary
+CC-2023-22768,closure_date,2024-01-02 00:00:00,,original fallback (supplementary blank)
+CC-2023-22801,category,12 month review,Review,supplementary
+CC-2023-22811,category,complex case,Complex,supplementary
+CC-2023-22878,category,routine,Standard,supplementary
+CC-2023-22937,category,appeals,Appeal,supplementary
+CC-2023-22960,category,std,Standard,supplementary
+CC-2023-23017,category,exp,Expedited,supplementary
+CC-2023-23238,category,rev,Review,supplementary
+CC-2023-23269,closure_date,2023-10-13 00:00:00,,original fallback (supplementary blank)
+CC-2023-23432,category,std.,Standard,supplementary
+CC-2023-23572,category,complex (referred),Complex,supplementary
+CC-2023-23638,category,multi-agency,Complex,supplementary
+CC-2023-23949,category,standard case,Standard,supplementary
+CC-2023-24046,category,complex,Expedited,supplementary
+CC-2024-10047,closure_date,2024-07-01 00:00:00,2024-07-17,supplementary
+CC-2024-10066,category,cmplx,Complex,supplementary
+CC-2024-10149,category,fast track,Expedited,supplementary
+CC-2024-10204,district,Northgate,Weybridge,supplementary
+CC-2024-10204,category,annual review,Review,supplementary
+CC-2024-10290,category,std,Standard,supplementary
+CC-2024-10366,category,standard case,Standard,supplementary
+CC-2024-10377,category,urgent,Expedited,supplementary
+CC-2024-10411,category,standard,Expedited,supplementary
+CC-2024-10433,category,normal,Standard,supplementary
+CC-2024-10437,category,fast track,Expedited,supplementary
+CC-2024-10474,district,Calder Central,Weybridge,supplementary
+CC-2024-10474,closure_date,2024-07-01 00:00:00,2024-02-13,supplementary
+CC-2024-10520,category,fast track,Expedited,supplementary
+CC-2024-10553,closure_date,2024-07-01 00:00:00,2024-12-12,supplementary
+CC-2024-10553,category,standard case,Standard,supplementary
+CC-2024-10563,category,annual review,Review,supplementary
+CC-2024-10614,category,rev,Review,supplementary
+CC-2024-10633,category,exp,Expedited,supplementary
+CC-2024-10650,closure_date,2024-08-01 00:00:00,,original fallback (supplementary blank)
+CC-2024-10650,category,appeal - panel,Appeal,supplementary
+CC-2024-10730,closure_date,2024-07-01 00:00:00,2024-10-10,supplementary
+CC-2024-10748,category,standard,Expedited,supplementary
+CC-2024-10925,district,Calder Central,Weybridge,supplementary
+CC-2024-10925,closure_date,2024-07-01 00:00:00,2024-06-17,supplementary
+CC-2024-10925,category,std.,Standard,supplementary
+CC-2024-10936,closure_date,2024-07-01 00:00:00,2024-06-20,supplementary
+CC-2024-10940,category,rev,Review,supplementary
+CC-2024-10958,category,complex case,Complex,supplementary
+CC-2024-11005,category,std,Standard,supplementary
+CC-2024-11021,category,appeal - panel,Appeal,supplementary
+CC-2024-11082,closure_date,2024-11-03 00:00:00,,original fallback (supplementary blank)
+CC-2024-11115,category,12 month review,Review,supplementary
+CC-2024-11135,category,routine,Standard,supplementary
+CC-2024-11140,district,Weybridge,Calder Central,supplementary
+CC-2024-11153,category,expedite,Expedited,supplementary
+CC-2024-11166,closure_date,2024-07-01 00:00:00,2025-01-09,supplementary
+CC-2024-11183,category,normal,Standard,supplementary
+CC-2024-11286,category,complicated,Complex,supplementary
+CC-2024-11311,closure_date,2024-07-01 00:00:00,2024-03-27,supplementary
+CC-2024-11334,closure_date,2024-08-15 00:00:00,,original fallback (supplementary blank)
+CC-2024-11341,category,routine,Appeal,supplementary
+CC-2024-11360,category,urgent,Expedited,supplementary
+CC-2024-11385,district,Calder Central,Weybridge,supplementary
+CC-2024-11405,category,standard case,Standard,supplementary
+CC-2024-11435,district,Weybridge,Calder Central,supplementary
+CC-2024-11501,category,complex (referred),Complex,supplementary
+CC-2024-11509,district,Northgate,Weybridge,supplementary
+CC-2024-11532,closure_date,2024-07-01 00:00:00,2024-11-30,supplementary
+CC-2024-11546,closure_date,2024-03-22 00:00:00,,original fallback (supplementary blank)
+CC-2024-11546,category,standard - no issues,Standard,supplementary
+CC-2024-11550,category,standard - no issues,Standard,supplementary
+CC-2024-11600,category,routine,Standard,supplementary
+CC-2024-11605,category,standard,Appeal,supplementary
+CC-2024-11625,category,cmplx,Complex,supplementary
+CC-2024-11646,category,complex,Appeal,supplementary
+CC-2024-11752,category,normal,Standard,supplementary
+CC-2024-11763,category,complex - multi agency,Complex,supplementary
+CC-2024-11769,category,expedited,Appeal,supplementary
+CC-2024-11778,category,std,Standard,supplementary
+CC-2024-11792,closure_date,2024-07-01 00:00:00,2024-06-11,supplementary
+CC-2024-11801,district,Northgate,Weybridge,supplementary
+CC-2024-11810,category,normal,Standard,supplementary
+CC-2024-11858,category,expedited - urgent,Expedited,supplementary
+CC-2024-11880,category,std.,Standard,supplementary
+CC-2024-11880,category,std.,Standard,supplementary
+CC-2024-11891,category,panel appeal,Appeal,supplementary
+CC-2024-11900,category,rush,Expedited,supplementary
+CC-2024-11953,closure_date,2024-07-01 00:00:00,2024-08-06,supplementary
+CC-2024-11962,category,standard - no issues,Standard,supplementary
+CC-2024-12008,category,standard,Appeal,supplementary
+CC-2024-12040,category,routine,Standard,supplementary
+CC-2024-12064,category,complicated,Complex,supplementary
+CC-2024-12178,category,standard - no issues,Standard,supplementary
+CC-2024-12217,district,Northgate,Weybridge,supplementary
+CC-2024-12217,category,standard,Expedited,supplementary
+CC-2024-12238,category,complex case,Complex,supplementary
+CC-2024-12262,district,Northgate,Weybridge,supplementary
+CC-2024-12293,closure_date,2024-07-01 00:00:00,2024-08-26,supplementary
+CC-2024-12319,category,std,Standard,supplementary
+CC-2024-12320,category,standard - no issues,Standard,supplementary
+CC-2024-12322,category,routine,Standard,supplementary
+CC-2024-12381,category,complex case,Complex,supplementary
+CC-2024-12414,closure_date,2024-12-10 00:00:00,,original fallback (supplementary blank)
+CC-2024-12423,category,complex case,Complex,supplementary
+CC-2024-12426,closure_date,2024-04-05 00:00:00,,original fallback (supplementary blank)
+CC-2024-12444,category,periodic review,Review,supplementary
+CC-2024-12447,category,expedited - urgent,Expedited,supplementary
+CC-2024-12482,category,normal,Standard,supplementary
+CC-2024-12524,closure_date,2024-07-01 00:00:00,2025-01-18,supplementary
+CC-2024-12524,category,appeals,Appeal,supplementary
+CC-2024-12526,closure_date,2024-07-01 00:00:00,2024-05-28,supplementary
+CC-2024-12614,closure_date,2024-07-01 00:00:00,2024-11-17,supplementary
+CC-2024-12634,closure_date,2024-07-09 00:00:00,,original fallback (supplementary blank)
+CC-2024-12655,category,12 month review,Review,supplementary
+CC-2024-12666,category,fast track,Expedited,supplementary
+CC-2024-12679,district,Weybridge,Calder Central,supplementary
+CC-2024-12697,category,exp,Expedited,supplementary
+CC-2024-12821,category,standard - no issues,Standard,supplementary
+CC-2024-12830,category,expedited - urgent,Expedited,supplementary
+CC-2024-12894,category,std,Standard,supplementary
+CC-2024-12932,district,Weybridge,Calder Central,supplementary
+CC-2024-12998,category,standard,Review,supplementary
+CC-2024-13040,category,standard,Review,supplementary
+CC-2024-13106,category,rush,Standard,supplementary
+CC-2024-13110,district,Calder Central,Weybridge,supplementary
+CC-2024-13110,category,standard case,Standard,supplementary
+CC-2024-13160,category,expedited - urgent,Expedited,supplementary
+CC-2024-13216,category,complicated,Complex,supplementary
+CC-2024-13233,district,Weybridge,Calder Central,supplementary
+CC-2024-13335,category,standard case,Standard,supplementary
+CC-2024-13377,category,rush,Expedited,supplementary
+CC-2024-13384,category,expedited - urgent,Expedited,supplementary
+CC-2024-13496,district,Northgate,Weybridge,supplementary
+CC-2024-13540,district,Northgate,Weybridge,supplementary
+CC-2024-13540,category,complicated,Complex,supplementary
+CC-2024-13544,category,standard,Review,supplementary
+CC-2024-13547,category,fast track,Expedited,supplementary
+CC-2024-13570,district,Weybridge,Calder Central,supplementary
+CC-2024-13574,category,routine,Standard,supplementary
+CC-2024-13588,district,Northgate,Weybridge,supplementary
+CC-2024-13588,category,complicated,Complex,supplementary
+CC-2024-13660,category,cmplx,Complex,supplementary
+CC-2024-13674,closure_date,2024-07-01 00:00:00,2024-03-01,supplementary
+CC-2024-13702,category,complex case,Complex,supplementary
+CC-2024-13702,category,complex case,Complex,supplementary
+CC-2024-13758,closure_date,2024-07-01 00:00:00,2024-02-11,supplementary
+CC-2024-13759,district,Weybridge,Calder Central,supplementary
+CC-2024-13771,district,Northgate,Weybridge,supplementary
+CC-2024-13771,category,standard,Appeal,supplementary
+CC-2024-13780,category,complex - multi agency,Complex,supplementary
+CC-2024-13787,category,std.,Standard,supplementary
+CC-2024-13793,closure_date,2025-01-28 00:00:00,,original fallback (supplementary blank)
+CC-2024-13820,closure_date,2024-07-01 00:00:00,2024-06-23,supplementary
+CC-2024-13888,district,Weybridge,Calder Central,supplementary
+CC-2024-13948,category,complex case,Complex,supplementary
+CC-2024-14043,closure_date,2024-07-01 00:00:00,2024-10-22,supplementary
+CC-2024-14053,district,Calder Central,Weybridge,supplementary
+CC-2024-14063,category,panel appeal,Appeal,supplementary
+CC-2024-14092,category,std,Standard,supplementary
+CC-2024-14180,closure_date,2024-07-01 00:00:00,2024-09-19,supplementary
+CC-2024-14185,category,routine,Standard,supplementary
+CC-2024-14192,category,complex,Expedited,supplementary
+CC-2024-14239,category,standard case,Standard,supplementary
+CC-2024-14263,category,standard case,Standard,supplementary
+CC-2024-14345,category,complex - multi agency,Complex,supplementary
+CC-2024-14348,category,multi-agency,Complex,supplementary
+CC-2024-14355,closure_date,2024-07-01 00:00:00,2024-06-16,supplementary
+CC-2024-14360,district,Northgate,Weybridge,supplementary
+CC-2024-14360,closure_date,2024-07-01 00:00:00,2025-02-19,supplementary
+CC-2024-14372,category,normal,Standard,supplementary
+CC-2024-14408,category,normal,Standard,supplementary
+CC-2024-14422,category,routine,Standard,supplementary
+CC-2024-14449,district,Weybridge,Calder Central,supplementary
+CC-2024-14454,category,cmplx,Expedited,supplementary
+CC-2024-14506,closure_date,2024-07-01 00:00:00,2024-12-24,supplementary
+CC-2024-14510,category,standard case,Standard,supplementary
+CC-2024-14529,category,standard,Review,supplementary
+CC-2024-14578,category,appeal - panel,Appeal,supplementary
+CC-2024-14600,category,routine,Standard,supplementary
+CC-2024-14609,category,std.,Standard,supplementary
+CC-2024-14610,category,normal,Standard,supplementary
+CC-2024-14616,closure_date,2024-07-01 00:00:00,2024-12-19,supplementary
+CC-2024-14635,category,complex (referred),Complex,supplementary
+CC-2024-14659,category,standard,Review,supplementary
+CC-2024-14659,category,standard,Review,supplementary
+CC-2024-14698,category,multi-agency,Appeal,supplementary
+CC-2024-14705,district,Northgate,Weybridge,supplementary
+CC-2024-14715,category,rush,Expedited,supplementary
+CC-2024-14748,category,12 month review,Review,supplementary
+CC-2024-14815,closure_date,2024-07-01 00:00:00,2024-07-11,supplementary
+CC-2024-14842,district,Calder Central,Weybridge,supplementary
+CC-2024-14860,category,standard,Expedited,supplementary
+CC-2024-14862,category,std.,Standard,supplementary
+CC-2024-14867,district,Northgate,Weybridge,supplementary
+CC-2024-14867,closure_date,2024-07-01 00:00:00,2024-12-20,supplementary
+CC-2024-14867,category,expedited - urgent,Expedited,supplementary
+CC-2024-14886,category,complex - multi agency,Complex,supplementary
+CC-2024-14891,district,Calder Central,Weybridge,supplementary
+CC-2024-14932,closure_date,2024-07-01 00:00:00,2025-01-01,supplementary
+CC-2024-14957,category,complex case,Complex,supplementary
+CC-2024-14964,category,appeal - panel,Appeal,supplementary
+CC-2024-15009,district,Calder Central,Weybridge,supplementary
+CC-2024-15009,category,std.,Standard,supplementary
+CC-2024-15077,district,Northgate,Weybridge,supplementary
+CC-2024-15177,category,cmplx,Complex,supplementary
+CC-2024-15204,category,12 month review,Appeal,supplementary
+CC-2024-15274,category,standard case,Standard,supplementary
+CC-2024-15338,category,complex case,Complex,supplementary
+CC-2024-15393,district,Northgate,Weybridge,supplementary
+CC-2024-15393,category,std.,Standard,supplementary
+CC-2024-15415,category,standard - no issues,Standard,supplementary
+CC-2024-15426,district,Calder Central,Weybridge,supplementary
+CC-2024-15426,category,standard case,Standard,supplementary
+CC-2024-15448,district,Calder Central,Weybridge,supplementary
+CC-2024-15448,closure_date,2024-07-01 00:00:00,2024-08-01,supplementary
+CC-2024-15490,category,12 month review,Review,supplementary
+CC-2024-15531,category,complex (referred),Complex,supplementary
+CC-2024-15557,category,routine,Standard,supplementary
+CC-2024-15566,closure_date,2024-07-01 00:00:00,2024-04-18,supplementary
+CC-2024-15568,category,routine,Standard,supplementary
+CC-2024-15588,category,complex (referred),Complex,supplementary
+CC-2024-15596,district,Calder Central,Weybridge,supplementary
+CC-2024-15596,category,std.,Standard,supplementary
+CC-2024-15607,closure_date,2024-07-01 00:00:00,2024-05-22,supplementary
+CC-2024-15646,category,complex - multi agency,Complex,supplementary
+CC-2024-15656,closure_date,2024-07-01 00:00:00,2024-12-22,supplementary
+CC-2024-15716,district,Weybridge,Calder Central,supplementary
+CC-2024-15716,closure_date,2025-03-04 00:00:00,,original fallback (supplementary blank)
+CC-2024-15724,category,standard,Appeal,supplementary
+CC-2024-15790,category,normal,Standard,supplementary
+CC-2024-15796,district,Weybridge,Calder Central,supplementary
+CC-2024-15800,district,Weybridge,Calder Central,supplementary
+CC-2024-15811,district,Calder Central,Weybridge,supplementary
+CC-2024-15811,category,multi-agency,Complex,supplementary
+CC-2024-15832,category,urgent,Expedited,supplementary
+CC-2024-15930,category,complex,Standard,supplementary
+CC-2024-15957,district,Northgate,Weybridge,supplementary
+CC-2024-16077,category,app,Appeal,supplementary
+CC-2024-16150,category,std,Standard,supplementary
+CC-2024-16169,district,Weybridge,Calder Central,supplementary
+CC-2024-16169,category,exp,Expedited,supplementary
+CC-2024-16194,closure_date,2024-07-01 00:00:00,2024-07-02,supplementary
+CC-2024-16194,category,rev,Review,supplementary
+CC-2024-16284,category,standard case,Standard,supplementary
+CC-2024-16290,category,normal,Standard,supplementary
+CC-2024-16321,category,complex,Expedited,supplementary
+CC-2024-16367,closure_date,2024-10-11 00:00:00,,original fallback (supplementary blank)
+CC-2024-16371,closure_date,2024-07-01 00:00:00,2024-06-24,supplementary
+CC-2024-16436,closure_date,2024-07-01 00:00:00,2024-03-10,supplementary
+CC-2024-16449,closure_date,2024-07-01 00:00:00,2024-12-21,supplementary
+CC-2024-16478,category,complex case,Complex,supplementary
+CC-2024-16508,category,standard - no issues,Standard,supplementary
+CC-2024-16565,closure_date,2024-09-13 00:00:00,,original fallback (supplementary blank)
+CC-2024-16565,category,standard case,Standard,supplementary
+CC-2024-16601,closure_date,2024-09-05 00:00:00,,original fallback (supplementary blank)
+CC-2024-16637,category,expedite,Expedited,supplementary
+CC-2024-16639,closure_date,2024-07-01 00:00:00,2024-09-30,supplementary
+CC-2024-16692,category,std,Standard,supplementary
+CC-2024-16698,category,standard - no issues,Appeal,supplementary
+CC-2024-16723,category,standard,Expedited,supplementary
+CC-2024-16736,category,standard case,Standard,supplementary
+CC-2024-16737,category,complex - multi agency,Standard,supplementary
+CC-2024-16758,category,periodic review,Review,supplementary
+CC-2024-16807,closure_date,2024-02-27 00:00:00,,original fallback (supplementary blank)
+CC-2024-16852,category,complicated,Complex,supplementary
+CC-2024-16891,category,complex case,Complex,supplementary
+CC-2024-17075,closure_date,2024-07-01 00:00:00,2024-05-15,supplementary
+CC-2024-17172,category,routine,Standard,supplementary
+CC-2024-17225,district,Weybridge,Calder Central,supplementary
+CC-2024-17254,category,routine,Standard,supplementary
+CC-2024-17299,category,standard,Complex,supplementary
+CC-2024-17367,category,std.,Standard,supplementary
+CC-2024-17420,district,Northgate,Weybridge,supplementary
+CC-2024-17437,closure_date,2025-02-13 00:00:00,,original fallback (supplementary blank)
+CC-2024-17442,category,routine,Standard,supplementary
+CC-2024-17496,closure_date,2024-07-01 00:00:00,2024-11-01,supplementary
+CC-2024-17545,category,standard - no issues,Standard,supplementary
+CC-2024-17598,district,Weybridge,Calder Central,supplementary
+CC-2024-17598,category,standard case,Standard,supplementary
+CC-2024-17610,category,fast track,Expedited,supplementary
+CC-2024-17685,closure_date,2025-02-14 00:00:00,,original fallback (supplementary blank)
+CC-2024-17723,category,std,Standard,supplementary
+CC-2024-17735,closure_date,2023-03-29 00:00:00,,original fallback (supplementary blank)
+CC-2024-17737,category,standard,Complex,supplementary
+CC-2024-17747,category,rev,Review,supplementary
+CC-2024-17753,category,standard - no issues,Standard,supplementary
+CC-2024-17761,district,Calder Central,Weybridge,supplementary
+CC-2024-17790,category,complex,Standard,supplementary
+CC-2024-17874,closure_date,2024-11-07 00:00:00,,original fallback (supplementary blank)
+CC-2024-17903,category,multi-agency,Complex,supplementary
+CC-2024-17930,closure_date,2024-07-01 00:00:00,2025-02-23,supplementary
+CC-2024-17959,category,routine,Standard,supplementary
+CC-2024-17964,category,periodic review,Review,supplementary
+CC-2024-18045,district,Northgate,Weybridge,supplementary
+CC-2024-18141,category,appeal - panel,Appeal,supplementary
+CC-2024-18298,category,standard,Expedited,supplementary
+CC-2024-18326,category,review,Standard,supplementary
+CC-2024-18330,district,Northgate,Weybridge,supplementary
+CC-2024-18367,category,std.,Standard,supplementary
+CC-2024-18399,district,Calder Central,Weybridge,supplementary
+CC-2024-18471,closure_date,2024-07-01 00:00:00,2024-09-13,supplementary
+CC-2024-18471,category,routine,Standard,supplementary
+CC-2024-18484,closure_date,2024-07-01 00:00:00,2025-01-17,supplementary
+CC-2024-18494,category,complex case,Complex,supplementary
+CC-2024-18585,category,complicated,Complex,supplementary
+CC-2024-18588,category,complex - multi agency,Complex,supplementary
+CC-2024-18651,closure_date,2024-07-01 00:00:00,2025-02-06,supplementary
+CC-2024-18651,category,standard case,Standard,supplementary
+CC-2024-18659,category,routine,Expedited,supplementary
+CC-2024-18771,category,review,Standard,supplementary
+CC-2024-18772,district,Calder Central,Weybridge,supplementary
+CC-2024-18772,category,std,Standard,supplementary
+CC-2024-18820,category,routine,Standard,supplementary
+CC-2024-18865,closure_date,2024-07-01 00:00:00,2025-01-29,supplementary
+CC-2024-18875,category,standard,Complex,supplementary
+CC-2024-18904,category,standard - no issues,Standard,supplementary
+CC-2024-18909,category,cmplx,Complex,supplementary
+CC-2024-19026,district,Weybridge,Calder Central,supplementary
+CC-2024-19038,category,std.,Standard,supplementary
+CC-2024-19043,closure_date,2024-07-01 00:00:00,2024-07-31,supplementary
+CC-2024-19100,category,routine,Standard,supplementary
+CC-2024-19172,category,expedited - urgent,Expedited,supplementary
+CC-2024-19182,category,std,Standard,supplementary
+CC-2024-19247,category,std,Standard,supplementary
+CC-2024-19252,category,standard,Expedited,supplementary
+CC-2024-19271,category,standard - no issues,Standard,supplementary
+CC-2024-19312,district,Calder Central,Weybridge,supplementary
+CC-2024-19340,closure_date,2025-01-05 00:00:00,,original fallback (supplementary blank)
+CC-2024-19353,category,complex (referred),Complex,supplementary
+CC-2024-19375,category,routine,Standard,supplementary
+CC-2024-19400,district,Calder Central,Weybridge,supplementary
+CC-2024-19436,category,exp,Expedited,supplementary
+CC-2024-19474,category,complicated,Complex,supplementary
+CC-2024-19499,closure_date,2024-07-01 00:00:00,2024-08-23,supplementary
+CC-2024-19514,closure_date,2024-07-01 00:00:00,2024-10-12,supplementary
+CC-2024-19532,category,12 month review,Review,supplementary
+CC-2024-19540,category,complex - multi agency,Complex,supplementary
+CC-2024-19555,category,multi-agency,Complex,supplementary
+CC-2024-19591,category,standard,Expedited,supplementary
+CC-2024-19618,category,standard - no issues,Standard,supplementary
+CC-2024-19619,category,review,Expedited,supplementary
+CC-2024-19620,closure_date,2024-07-01 00:00:00,2024-12-13,supplementary
+CC-2024-19620,category,normal,Standard,supplementary
+CC-2024-19656,category,routine,Standard,supplementary
+CC-2024-19758,category,complex,Standard,supplementary
+CC-2024-19759,category,complex,Expedited,supplementary
+CC-2024-19836,closure_date,2024-07-01 00:00:00,2024-07-28,supplementary
+CC-2024-19848,district,Calder Central,Weybridge,supplementary
+CC-2024-19848,category,normal,Standard,supplementary
+CC-2024-19862,category,standard case,Standard,supplementary
+CC-2024-19872,district,Calder Central,Weybridge,supplementary
+CC-2024-19872,category,standard,Expedited,supplementary
+CC-2024-19873,category,12 month review,Review,supplementary
+CC-2024-19904,category,annual review,Review,supplementary
+CC-2024-19925,category,standard - no issues,Standard,supplementary
+CC-2024-19967,district,Weybridge,Calder Central,supplementary
+CC-2024-19967,category,periodic review,Review,supplementary
+CC-2024-20014,category,standard case,Standard,supplementary
+CC-2024-20047,category,standard case,Standard,supplementary
+CC-2024-20082,category,std.,Standard,supplementary
+CC-2024-20091,category,complex case,Complex,supplementary
+CC-2024-20114,category,cmplx,Complex,supplementary
+CC-2024-20242,category,appeal,Expedited,supplementary
+CC-2024-20281,category,exp,Expedited,supplementary
+CC-2024-20289,closure_date,2024-07-18 00:00:00,,original fallback (supplementary blank)
+CC-2024-20322,district,Northgate,Weybridge,supplementary
+CC-2024-20341,category,complex (referred),Complex,supplementary
+CC-2024-20350,category,standard,Complex,supplementary
+CC-2024-20375,category,standard - no issues,Standard,supplementary
+CC-2024-20549,category,appeal - panel,Appeal,supplementary
+CC-2024-20553,category,periodic review,Review,supplementary
+CC-2024-20647,category,complex (referred),Complex,supplementary
+CC-2024-20649,district,Weybridge,Calder Central,supplementary
+CC-2024-20649,category,app,Appeal,supplementary
+CC-2024-20666,category,standard case,Standard,supplementary
+CC-2024-20778,closure_date,2024-07-01 00:00:00,2024-06-17,supplementary
+CC-2024-20797,category,standard - no issues,Standard,supplementary
+CC-2024-20837,category,routine,Standard,supplementary
+CC-2024-20878,category,expedited - urgent,Expedited,supplementary
+CC-2024-20883,district,Weybridge,Calder Central,supplementary
+CC-2024-20937,category,normal,Standard,supplementary
+CC-2024-20939,closure_date,2024-07-01 00:00:00,2025-02-05,supplementary
+CC-2024-20983,category,panel appeal,Appeal,supplementary
+CC-2024-21025,category,12 month review,Review,supplementary
+CC-2024-21045,closure_date,2024-07-01 00:00:00,2024-07-17,supplementary
+CC-2024-21108,category,standard case,Standard,supplementary
+CC-2024-21110,closure_date,2024-07-01 00:00:00,2024-06-01,supplementary
+CC-2024-21110,category,complex,Review,supplementary
+CC-2024-21130,district,Weybridge,Calder Central,supplementary
+CC-2024-21158,category,routine,Standard,supplementary
+CC-2024-21198,district,Northgate,Weybridge,supplementary
+CC-2024-21198,closure_date,2024-07-01 00:00:00,2024-05-13,supplementary
+CC-2024-21199,category,standard - no issues,Standard,supplementary
+CC-2024-21256,category,complex case,Complex,supplementary
+CC-2024-21348,category,multi-agency,Complex,supplementary
+CC-2024-21348,category,multi-agency,Complex,supplementary
+CC-2024-21373,closure_date,2024-07-01 00:00:00,2024-08-27,supplementary
+CC-2024-21376,category,complex,Standard,supplementary
+CC-2024-21381,closure_date,2024-07-24 00:00:00,,original fallback (supplementary blank)
+CC-2024-21430,category,complex - multi agency,Complex,supplementary
+CC-2024-21558,category,complex,Appeal,supplementary
+CC-2024-21570,closure_date,2024-11-01 00:00:00,,original fallback (supplementary blank)
+CC-2024-21572,category,cmplx,Complex,supplementary
+CC-2024-21655,category,expedite,Expedited,supplementary
+CC-2024-21676,category,complicated,Standard,supplementary
+CC-2024-21704,category,standard case,Standard,supplementary
+CC-2024-21716,category,standard - no issues,Standard,supplementary
+CC-2024-21758,category,std.,Standard,supplementary
+CC-2024-21761,category,std,Standard,supplementary
+CC-2024-21817,category,rush,Expedited,supplementary
+CC-2024-21853,category,standard - no issues,Standard,supplementary
+CC-2024-21939,category,rev,Review,supplementary
+CC-2024-21957,district,Calder Central,Weybridge,supplementary
+CC-2024-21981,category,standard - no issues,Standard,supplementary
+CC-2024-22027,closure_date,2024-07-01 00:00:00,2024-12-20,supplementary
+CC-2024-22110,category,app,Appeal,supplementary
+CC-2024-22113,category,std,Standard,supplementary
+CC-2024-22196,category,std,Standard,supplementary
+CC-2024-22200,category,complex,Appeal,supplementary
+CC-2024-22240,closure_date,2024-07-01 00:00:00,2024-11-09,supplementary
+CC-2024-22275,category,std.,Standard,supplementary
+CC-2024-22287,category,cmplx,Complex,supplementary
+CC-2024-22379,district,Weybridge,Calder Central,supplementary
+CC-2024-22396,closure_date,2024-07-01 00:00:00,2024-07-30,supplementary
+CC-2024-22437,district,Calder Central,Weybridge,supplementary
+CC-2024-22485,category,complicated,Complex,supplementary
+CC-2024-22486,category,expedite,Standard,supplementary
+CC-2024-22572,category,complex case,Complex,supplementary
+CC-2024-22575,category,normal,Standard,supplementary
+CC-2024-22748,category,standard - no issues,Standard,supplementary
+CC-2024-22754,category,std.,Standard,supplementary
+CC-2024-22804,category,standard - no issues,Standard,supplementary
+CC-2024-22818,category,review,Appeal,supplementary
+CC-2024-22851,closure_date,2024-07-01 00:00:00,2024-12-25,supplementary
+CC-2024-22913,district,Calder Central,Weybridge,supplementary
+CC-2024-22921,category,appeals,Appeal,supplementary
+CC-2024-22938,category,complex - multi agency,Complex,supplementary
+CC-2024-22976,district,Northgate,Weybridge,supplementary
+CC-2024-22976,category,standard - no issues,Standard,supplementary
+CC-2024-22991,category,fast track,Expedited,supplementary
+CC-2024-23002,category,appeal - panel,Appeal,supplementary
+CC-2024-23051,district,Calder Central,Weybridge,supplementary
+CC-2024-23081,category,cmplx,Complex,supplementary
+CC-2024-23089,category,complex case,Complex,supplementary
+CC-2024-23090,closure_date,2024-07-01 00:00:00,2024-03-13,supplementary
+CC-2024-23102,closure_date,2025-01-23 00:00:00,,original fallback (supplementary blank)
+CC-2024-23122,category,urgent,Expedited,supplementary
+CC-2024-23177,category,std.,Standard,supplementary
+CC-2024-23222,category,standard - no issues,Standard,supplementary
+CC-2024-23275,category,fast track,Expedited,supplementary
+CC-2024-23297,category,normal,Standard,supplementary
+CC-2024-23383,closure_date,2024-06-13 00:00:00,,original fallback (supplementary blank)
+CC-2024-23383,category,12 month review,Review,supplementary
+CC-2024-23394,closure_date,2024-11-10 00:00:00,,original fallback (supplementary blank)
+CC-2024-23406,category,rush,Expedited,supplementary
+CC-2024-23410,category,standard case,Standard,supplementary
+CC-2024-23420,district,Northgate,Weybridge,supplementary
+CC-2024-23433,category,standard,Review,supplementary
+CC-2024-23442,category,complex case,Complex,supplementary
+CC-2024-23451,category,app,Expedited,supplementary
+CC-2024-23457,category,routine,Standard,supplementary
+CC-2024-23493,category,complicated,Complex,supplementary
+CC-2024-23510,category,complicated,Complex,supplementary
+CC-2024-23528,category,appeals,Appeal,supplementary
+CC-2024-23529,district,Weybridge,Calder Central,supplementary
+CC-2024-23529,closure_date,2024-07-01 00:00:00,2024-06-04,supplementary
+CC-2024-23530,closure_date,2024-07-01 00:00:00,2024-07-28,supplementary
+CC-2024-23530,category,std.,Standard,supplementary
+CC-2024-23536,category,complex,Review,supplementary
+CC-2024-23606,category,standard - no issues,Standard,supplementary
+CC-2024-23640,category,appeal,Review,supplementary
+CC-2024-23641,closure_date,2024-03-10 00:00:00,,original fallback (supplementary blank)
+CC-2024-23674,category,cmplx,Complex,supplementary
+CC-2024-23685,category,normal,Standard,supplementary
+CC-2024-23691,category,review,Standard,supplementary
+CC-2024-23719,category,review,Complex,supplementary
+CC-2024-23737,category,12 month review,Review,supplementary
+CC-2024-23783,category,complicated,Complex,supplementary
+CC-2024-23789,category,routine,Standard,supplementary
+CC-2024-23803,category,cmplx,Complex,supplementary
+CC-2024-23817,category,annual review,Review,supplementary
+CC-2024-23826,district,Calder Central,Weybridge,supplementary
+CC-2024-23830,closure_date,2024-07-01 00:00:00,2024-02-06,supplementary
+CC-2024-23830,category,standard case,Appeal,supplementary
+CC-2024-23910,category,routine,Standard,supplementary
+CC-2024-23938,district,Weybridge,Calder Central,supplementary
+CC-2024-23947,category,annual review,Review,supplementary
+CC-2024-23951,category,routine,Standard,supplementary
+CC-2024-23991,closure_date,2024-07-01 00:00:00,2025-07-03,supplementary
+CC-2024-23991,category,complex (referred),Complex,supplementary
+CC-2024-23998,category,standard,Review,supplementary
+CC-2024-24036,category,complex - multi agency,Complex,supplementary
+CC-2024-24056,category,expedite,Expedited,supplementary
+CC-2024-24081,closure_date,2024-07-01 00:00:00,2024-08-21,supplementary
+CC-2024-24081,category,annual review,Review,supplementary
+CC-2024-24084,category,routine,Standard,supplementary
+CC-2024-24094,category,complex,Review,supplementary
+CC-2024-24106,category,std,Standard,supplementary
+CC-2024-24122,closure_date,2024-02-29 00:00:00,,original fallback (supplementary blank)
+CC-2024-24176,category,std,Standard,supplementary
+CC-2024-24183,category,complex case,Complex,supplementary
+CC-2025-10015,category,fast track,Complex,supplementary
+CC-2025-10102,category,standard - no issues,Standard,supplementary
+CC-2025-10102,category,standard - no issues,Standard,supplementary
+CC-2025-10103,category,multi-agency,Complex,supplementary
+CC-2025-10112,district,Northgate,Weybridge,supplementary
+CC-2025-10129,category,normal,Standard,supplementary
+CC-2025-10168,district,Weybridge,Calder Central,supplementary
+CC-2025-10168,category,standard - no issues,Standard,supplementary
+CC-2025-10183,category,exp,Complex,supplementary
+CC-2025-10346,category,12 month review,Review,supplementary
+CC-2025-10352,category,complicated,Complex,supplementary
+CC-2025-10422,district,Weybridge,Calder Central,supplementary
+CC-2025-10422,category,standard case,Standard,supplementary
+CC-2025-10457,category,normal,Standard,supplementary
+CC-2025-10487,category,12 month review,Review,supplementary
+CC-2025-10499,category,12 month review,Review,supplementary
+CC-2025-10540,category,fast track,Expedited,supplementary
+CC-2025-10624,category,review,Standard,supplementary
+CC-2025-10625,district,Calder Central,Weybridge,supplementary
+CC-2025-10661,category,expedited - urgent,Expedited,supplementary
+CC-2025-10677,district,Calder Central,Weybridge,supplementary
+CC-2025-10685,category,std.,Standard,supplementary
+CC-2025-10692,category,standard case,Standard,supplementary
+CC-2025-10739,category,normal,Standard,supplementary
+CC-2025-10758,category,std,Standard,supplementary
+CC-2025-10777,district,Northgate,Weybridge,supplementary
+CC-2025-10817,district,Weybridge,Calder Central,supplementary
+CC-2025-10819,category,app,Complex,supplementary
+CC-2025-10829,category,multi-agency,Complex,supplementary
+CC-2025-10840,district,Weybridge,Calder Central,supplementary
+CC-2025-10860,category,standard,Review,supplementary
+CC-2025-10862,category,annual review,Review,supplementary
+CC-2025-10879,closure_date,2024-07-01 00:00:00,2025-09-07,supplementary
+CC-2025-10896,category,routine,Standard,supplementary
+CC-2025-10918,district,Weybridge,Calder Central,supplementary
+CC-2025-10933,district,Calder Central,Weybridge,supplementary
+CC-2025-10933,category,standard case,Standard,supplementary
+CC-2025-10953,district,Calder Central,Weybridge,supplementary
+CC-2025-10953,category,complex (referred),Standard,supplementary
+CC-2025-10953,district,Calder Central,Weybridge,supplementary
+CC-2025-10953,category,complex (referred),Standard,supplementary
+CC-2025-10956,category,standard - no issues,Standard,supplementary
+CC-2025-10964,closure_date,2024-07-01 00:00:00,2025-07-15,supplementary
+CC-2025-10998,category,complex - multi agency,Complex,supplementary
+CC-2025-11023,category,12 month review,Review,supplementary
+CC-2025-11044,category,exp,Expedited,supplementary
+CC-2025-11052,category,standard,Review,supplementary
+CC-2025-11056,category,complex - multi agency,Complex,supplementary
+CC-2025-11067,category,app,Appeal,supplementary
+CC-2025-11138,district,Calder Central,Weybridge,supplementary
+CC-2025-11173,district,Northgate,Weybridge,supplementary
+CC-2025-11173,closure_date,2025-02-10 00:00:00,,original fallback (supplementary blank)
+CC-2025-11173,district,Northgate,Weybridge,supplementary
+CC-2025-11173,closure_date,2025-02-10 00:00:00,,original fallback (supplementary blank)
+CC-2025-11178,district,Northgate,Weybridge,supplementary
+CC-2025-11195,closure_date,2025-09-28 00:00:00,,original fallback (supplementary blank)
+CC-2025-11211,category,routine,Standard,supplementary
+CC-2025-11213,closure_date,2024-07-01 00:00:00,2025-10-13,supplementary
+CC-2025-11249,category,annual review,Review,supplementary
+CC-2025-11272,category,standard - no issues,Standard,supplementary
+CC-2025-11309,category,expedite,Expedited,supplementary
+CC-2025-11316,category,complicated,Complex,supplementary
+CC-2025-11346,closure_date,2025-04-17 00:00:00,,original fallback (supplementary blank)
+CC-2025-11397,category,normal,Standard,supplementary
+CC-2025-11403,district,Northgate,Weybridge,supplementary
+CC-2025-11472,category,std.,Standard,supplementary
+CC-2025-11580,closure_date,2024-07-01 00:00:00,2025-10-10,supplementary
+CC-2025-11580,category,normal,Standard,supplementary
+CC-2025-11584,category,std.,Standard,supplementary
+CC-2025-11611,closure_date,2025-07-10 00:00:00,,original fallback (supplementary blank)
+CC-2025-11611,category,std,Standard,supplementary
+CC-2025-11631,district,Calder Central,Weybridge,supplementary
+CC-2025-11701,category,expedite,Expedited,supplementary
+CC-2025-11714,category,normal,Standard,supplementary
+CC-2025-11766,district,Weybridge,Calder Central,supplementary
+CC-2025-11770,district,Northgate,Weybridge,supplementary
+CC-2025-11786,category,routine,Standard,supplementary
+CC-2025-11814,category,standard,Appeal,supplementary
+CC-2025-11831,category,rev,Review,supplementary
+CC-2025-11834,category,normal,Standard,supplementary
+CC-2025-11881,district,Weybridge,Calder Central,supplementary
+CC-2025-11905,category,complicated,Complex,supplementary
+CC-2025-11906,category,appeal - panel,Appeal,supplementary
+CC-2025-11922,category,routine,Complex,supplementary
+CC-2025-11939,district,Calder Central,Weybridge,supplementary
+CC-2025-11948,category,expedited - urgent,Expedited,supplementary
+CC-2025-12017,category,std.,Standard,supplementary
+CC-2025-12060,category,standard case,Standard,supplementary
+CC-2025-12132,closure_date,2024-07-01 00:00:00,2025-04-02,supplementary
+CC-2025-12220,category,complicated,Complex,supplementary
+CC-2025-12282,closure_date,2024-07-01 00:00:00,2025-03-22,supplementary
+CC-2025-12290,category,appeal - panel,Appeal,supplementary
+CC-2025-12294,district,Northgate,Weybridge,supplementary
+CC-2025-12298,category,standard,Expedited,supplementary
+CC-2025-12382,district,Calder Central,Weybridge,supplementary
+CC-2025-12457,category,annual review,Review,supplementary
+CC-2025-12465,district,Northgate,Weybridge,supplementary
+CC-2025-12465,category,complex case,Complex,supplementary
+CC-2025-12546,category,app,Appeal,supplementary
+CC-2025-12555,category,exp,Expedited,supplementary
+CC-2025-12560,category,annual review,Review,supplementary
+CC-2025-12615,category,panel appeal,Appeal,supplementary
+CC-2025-12628,district,Weybridge,Calder Central,supplementary
+CC-2025-12660,category,std,Standard,supplementary
+CC-2025-12703,closure_date,2024-07-01 00:00:00,2025-08-21,supplementary
+CC-2025-12736,category,standard case,Standard,supplementary
+CC-2025-12778,category,standard case,Standard,supplementary
+CC-2025-12802,category,12 month review,Review,supplementary
+CC-2025-12820,district,Northgate,Weybridge,supplementary
+CC-2025-12820,category,complicated,Complex,supplementary
+CC-2025-12828,closure_date,2024-07-01 00:00:00,2025-04-08,supplementary
+CC-2025-12828,category,normal,Standard,supplementary
+CC-2025-12835,category,rush,Expedited,supplementary
+CC-2025-12869,closure_date,2024-07-01 00:00:00,2025-04-19,supplementary
+CC-2025-12870,category,exp,Expedited,supplementary
+CC-2025-12899,category,multi-agency,Complex,supplementary
+CC-2025-12920,category,routine,Standard,supplementary
+CC-2025-12940,category,rev,Review,supplementary
+CC-2025-12972,category,normal,Standard,supplementary
+CC-2025-13003,closure_date,2025-09-23 00:00:00,,original fallback (supplementary blank)
+CC-2025-13031,category,complex (referred),Complex,supplementary
+CC-2025-13047,closure_date,2025-03-05 00:00:00,,original fallback (supplementary blank)
+CC-2025-13047,category,standard case,Standard,supplementary
+CC-2025-13135,category,expedited,Appeal,supplementary
+CC-2025-13142,category,multi-agency,Complex,supplementary
+CC-2025-13161,category,routine,Standard,supplementary
+CC-2025-13210,category,complicated,Complex,supplementary
+CC-2025-13232,category,periodic review,Review,supplementary
+CC-2025-13267,category,complex case,Complex,supplementary
+CC-2025-13269,category,app,Appeal,supplementary
+CC-2025-13287,category,std,Standard,supplementary
+CC-2025-13297,district,Calder Central,Weybridge,supplementary
+CC-2025-13342,closure_date,2024-07-01 00:00:00,2025-04-16,supplementary
+CC-2025-13342,category,std.,Standard,supplementary
+CC-2025-13357,closure_date,2025-08-05 00:00:00,,original fallback (supplementary blank)
+CC-2025-13357,category,appeals,Appeal,supplementary
+CC-2025-13365,closure_date,2025-09-07 00:00:00,,original fallback (supplementary blank)
+CC-2025-13373,category,fast track,Expedited,supplementary
+CC-2025-13383,district,Northgate,Weybridge,supplementary
+CC-2025-13386,closure_date,2024-07-01 00:00:00,2025-05-02,supplementary
+CC-2025-13388,category,standard - no issues,Standard,supplementary
+CC-2025-13410,category,multi-agency,Complex,supplementary
+CC-2025-13464,category,multi-agency,Complex,supplementary
+CC-2025-13484,category,complex,Standard,supplementary
+CC-2025-13508,category,complex case,Complex,supplementary
+CC-2025-13575,category,12 month review,Review,supplementary
+CC-2025-13582,category,routine,Standard,supplementary
+CC-2025-13586,category,complex - multi agency,Appeal,supplementary
+CC-2025-13591,district,Calder Central,Weybridge,supplementary
+CC-2025-13601,category,complex - multi agency,Complex,supplementary
+CC-2025-13616,category,std.,Standard,supplementary
+CC-2025-13631,category,standard,Expedited,supplementary
+CC-2025-13648,category,appeals,Appeal,supplementary
+CC-2025-13690,category,std.,Standard,supplementary
+CC-2025-13699,district,Calder Central,Weybridge,supplementary
+CC-2025-13767,category,standard,Complex,supplementary
+CC-2025-13806,category,complex (referred),Complex,supplementary
+CC-2025-13857,category,routine,Standard,supplementary
+CC-2025-13913,district,Weybridge,Calder Central,supplementary
+CC-2025-13945,category,complex - multi agency,Complex,supplementary
+CC-2025-13952,category,standard - no issues,Standard,supplementary
+CC-2025-13980,category,routine,Standard,supplementary
+CC-2025-14016,category,normal,Standard,supplementary
+CC-2025-14044,category,normal,Standard,supplementary
+CC-2025-14077,category,urgent,Expedited,supplementary
+CC-2025-14081,category,std,Standard,supplementary
+CC-2025-14221,category,standard - no issues,Standard,supplementary
+CC-2025-14236,district,Calder Central,Weybridge,supplementary
+CC-2025-14252,category,exp,Expedited,supplementary
+CC-2025-14310,category,multi-agency,Complex,supplementary
+CC-2025-14382,category,routine,Standard,supplementary
+CC-2025-14395,closure_date,2024-07-01 00:00:00,2025-02-22,supplementary
+CC-2025-14399,category,standard - no issues,Standard,supplementary
+CC-2025-14463,category,complex case,Complex,supplementary
+CC-2025-14504,category,standard - no issues,Standard,supplementary
+CC-2025-14520,closure_date,2025-10-22 00:00:00,,original fallback (supplementary blank)
+CC-2025-14520,category,standard - no issues,Standard,supplementary
+CC-2025-14536,category,complicated,Complex,supplementary
+CC-2025-14592,category,standard - no issues,Standard,supplementary
+CC-2025-14598,district,Northgate,Weybridge,supplementary
+CC-2025-14649,district,Weybridge,Calder Central,supplementary
+CC-2025-14657,category,normal,Standard,supplementary
+CC-2025-14667,category,annual review,Review,supplementary
+CC-2025-14672,category,complex case,Complex,supplementary
+CC-2025-14685,district,Calder Central,Weybridge,supplementary
+CC-2025-14694,category,annual review,Review,supplementary
+CC-2025-14728,district,Northgate,Weybridge,supplementary
+CC-2025-14791,category,cmplx,Complex,supplementary
+CC-2025-14820,category,normal,Standard,supplementary
+CC-2025-14868,closure_date,2024-07-01 00:00:00,2025-08-16,supplementary
+CC-2025-14874,category,std.,Standard,supplementary
+CC-2025-14879,closure_date,2024-07-01 00:00:00,2025-11-13,supplementary
+CC-2025-14879,category,standard - no issues,Standard,supplementary
+CC-2025-14887,category,routine,Standard,supplementary
+CC-2025-14899,category,standard - no issues,Standard,supplementary
+CC-2025-14944,category,appeal - panel,Complex,supplementary
+CC-2025-14949,category,normal,Standard,supplementary
+CC-2025-14970,category,standard case,Standard,supplementary
+CC-2025-14985,category,rush,Expedited,supplementary
+CC-2025-15047,category,complicated,Complex,supplementary
+CC-2025-15067,category,standard,Complex,supplementary
+CC-2025-15113,category,complex (referred),Complex,supplementary
+CC-2025-15158,category,standard,Complex,supplementary
+CC-2025-15160,district,Calder Central,Weybridge,supplementary
+CC-2025-15179,category,expedited,Complex,supplementary
+CC-2025-15199,closure_date,2024-07-01 00:00:00,2025-12-08,supplementary
+CC-2025-15222,category,complex,Review,supplementary
+CC-2025-15232,category,complex (referred),Complex,supplementary
+CC-2025-15293,closure_date,2024-07-01 00:00:00,2025-08-21,supplementary
+CC-2025-15293,category,periodic review,Review,supplementary
+CC-2025-15304,category,standard,Expedited,supplementary
+CC-2025-15333,category,multi-agency,Complex,supplementary
+CC-2025-15365,district,Northgate,Weybridge,supplementary
+CC-2025-15373,category,normal,Standard,supplementary
+CC-2025-15386,category,routine,Standard,supplementary
+CC-2025-15457,category,complex (referred),Complex,supplementary
+CC-2025-15476,category,std.,Standard,supplementary
+CC-2025-15492,category,standard - no issues,Review,supplementary
+CC-2025-15530,category,routine,Standard,supplementary
+CC-2025-15675,category,multi-agency,Complex,supplementary
+CC-2025-15795,category,periodic review,Review,supplementary
+CC-2025-15799,district,Northgate,Weybridge,supplementary
+CC-2025-15862,closure_date,2024-07-01 00:00:00,2025-07-17,supplementary
+CC-2025-15938,district,Calder Central,Weybridge,supplementary
+CC-2025-15938,category,standard case,Standard,supplementary
+CC-2025-15999,district,Northgate,Weybridge,supplementary
+CC-2025-16035,closure_date,2024-07-01 00:00:00,2025-06-20,supplementary
+CC-2025-16075,category,rush,Expedited,supplementary
+CC-2025-16085,closure_date,2025-11-04 00:00:00,,original fallback (supplementary blank)
+CC-2025-16085,category,complex case,Complex,supplementary
+CC-2025-16093,category,standard case,Standard,supplementary
+CC-2025-16097,category,complex,Standard,supplementary
+CC-2025-16152,category,periodic review,Review,supplementary
+CC-2025-16187,district,Calder Central,Weybridge,supplementary
+CC-2025-16192,category,appeal,Expedited,supplementary
+CC-2025-16202,district,Calder Central,Weybridge,supplementary
+CC-2025-16214,category,complex,Review,supplementary
+CC-2025-16221,closure_date,2025-07-06 00:00:00,,original fallback (supplementary blank)
+CC-2025-16250,closure_date,2024-07-01 00:00:00,2025-08-12,supplementary
+CC-2025-16250,category,standard case,Standard,supplementary
+CC-2025-16306,district,Northgate,Weybridge,supplementary
+CC-2025-16372,category,complex - multi agency,Complex,supplementary
+CC-2025-16457,category,complex case,Complex,supplementary
+CC-2025-16522,category,complex - multi agency,Complex,supplementary
+CC-2025-16557,category,multi-agency,Complex,supplementary
+CC-2025-16572,category,exp,Expedited,supplementary
+CC-2025-16604,category,complex (referred),Complex,supplementary
+CC-2025-16607,category,12 month review,Review,supplementary
+CC-2025-16618,district,Northgate,Weybridge,supplementary
+CC-2025-16678,category,std,Standard,supplementary
+CC-2025-16727,closure_date,2024-07-01 00:00:00,2025-10-28,supplementary
+CC-2025-16727,category,normal,Standard,supplementary
+CC-2025-16756,category,standard,Appeal,supplementary
+CC-2025-16760,category,rev,Review,supplementary
+CC-2025-16761,category,standard,Review,supplementary
+CC-2025-16824,closure_date,2025-03-01 00:00:00,,original fallback (supplementary blank)
+CC-2025-16859,category,standard,Review,supplementary
+CC-2025-16905,closure_date,2025-10-23 00:00:00,,original fallback (supplementary blank)
+CC-2025-16905,category,routine,Standard,supplementary
+CC-2025-16907,category,complex,Review,supplementary
+CC-2025-16920,category,complicated,Complex,supplementary
+CC-2025-16975,category,complex (referred),Complex,supplementary
+CC-2025-17053,category,multi-agency,Complex,supplementary
+CC-2025-17168,category,complex case,Appeal,supplementary
+CC-2025-17193,category,standard case,Standard,supplementary
+CC-2025-17234,category,review,Standard,supplementary
+CC-2025-17274,district,Weybridge,Calder Central,supplementary
+CC-2025-17313,closure_date,2024-07-01 00:00:00,2025-11-27,supplementary
+CC-2025-17313,category,cmplx,Complex,supplementary
+CC-2025-17347,category,panel appeal,Appeal,supplementary
+CC-2025-17422,district,Northgate,Weybridge,supplementary
+CC-2025-17427,district,Weybridge,Calder Central,supplementary
+CC-2025-17427,closure_date,2024-07-01 00:00:00,2025-11-24,supplementary
+CC-2025-17433,category,12 month review,Review,supplementary
+CC-2025-17448,closure_date,2024-07-01 00:00:00,2025-09-05,supplementary
+CC-2025-17499,category,standard,Review,supplementary
+CC-2025-17502,closure_date,2025-05-04 00:00:00,,original fallback (supplementary blank)
+CC-2025-17525,category,cmplx,Complex,supplementary
+CC-2025-17529,category,multi-agency,Complex,supplementary
+CC-2025-17532,category,rush,Expedited,supplementary
+CC-2025-17605,closure_date,2024-07-01 00:00:00,2025-07-23,supplementary
+CC-2025-17656,category,12 month review,Review,supplementary
+CC-2025-17684,category,cmplx,Complex,supplementary
+CC-2025-17710,category,standard case,Standard,supplementary
+CC-2025-17720,closure_date,2024-07-01 00:00:00,2025-09-19,supplementary
+CC-2025-17720,category,routine,Standard,supplementary
+CC-2025-17730,category,appeal - panel,Appeal,supplementary
+CC-2025-17795,category,periodic review,Review,supplementary
+CC-2025-17827,category,std.,Standard,supplementary
+CC-2025-17853,category,routine,Standard,supplementary
+CC-2025-17884,category,rev,Review,supplementary
+CC-2025-17918,category,standard,Appeal,supplementary
+CC-2025-17940,category,standard case,Standard,supplementary
+CC-2025-17962,closure_date,2024-07-01 00:00:00,2025-07-25,supplementary
+CC-2025-17965,category,normal,Standard,supplementary
+CC-2025-18056,category,std.,Standard,supplementary
+CC-2025-18076,closure_date,2024-07-01 00:00:00,2025-03-30,supplementary
+CC-2025-18084,category,standard - no issues,Standard,supplementary
+CC-2025-18170,district,Northgate,Weybridge,supplementary
+CC-2025-18191,category,standard,Expedited,supplementary
+CC-2025-18231,category,cmplx,Complex,supplementary
+CC-2025-18256,category,normal,Standard,supplementary
+CC-2025-18292,closure_date,2024-07-01 00:00:00,2025-04-06,supplementary
+CC-2025-18292,category,complex (referred),Complex,supplementary
+CC-2025-18295,category,std.,Standard,supplementary
+CC-2025-18350,category,complex,Standard,supplementary
+CC-2025-18352,closure_date,2024-07-01 00:00:00,2025-12-19,supplementary
+CC-2025-18384,category,std,Standard,supplementary
+CC-2025-18403,category,routine,Standard,supplementary
+CC-2025-18421,category,expedite,Expedited,supplementary
+CC-2025-18448,category,std,Standard,supplementary
+CC-2025-18453,category,standard case,Standard,supplementary
+CC-2025-18519,category,std,Standard,supplementary
+CC-2025-18526,closure_date,2025-04-15 00:00:00,,original fallback (supplementary blank)
+CC-2025-18526,category,12 month review,Review,supplementary
+CC-2025-18537,category,multi-agency,Complex,supplementary
+CC-2025-18565,category,complicated,Complex,supplementary
+CC-2025-18572,category,std.,Standard,supplementary
+CC-2025-18579,district,Northgate,Weybridge,supplementary
+CC-2025-18586,closure_date,2024-07-01 00:00:00,2025-08-09,supplementary
+CC-2025-18591,category,standard case,Standard,supplementary
+CC-2025-18625,category,cmplx,Complex,supplementary
+CC-2025-18634,district,Calder Central,Weybridge,supplementary
+CC-2025-18640,category,routine,Standard,supplementary
+CC-2025-18667,closure_date,2024-07-01 00:00:00,2025-08-19,supplementary
+CC-2025-18699,category,urgent,Expedited,supplementary
+CC-2025-18713,category,routine,Standard,supplementary
+CC-2025-18807,category,std.,Standard,supplementary
+CC-2025-18899,district,Northgate,Weybridge,supplementary
+CC-2025-18944,category,standard,Review,supplementary
+CC-2025-19004,category,standard case,Standard,supplementary
+CC-2025-19022,closure_date,2024-07-01 00:00:00,2025-08-22,supplementary
+CC-2025-19022,category,exp,Expedited,supplementary
+CC-2025-19042,district,Calder Central,Weybridge,supplementary
+CC-2025-19081,category,standard - no issues,Standard,supplementary
+CC-2025-19083,closure_date,2024-07-01 00:00:00,2025-11-04,supplementary
+CC-2025-19169,category,complex - multi agency,Complex,supplementary
+CC-2025-19229,category,rev,Review,supplementary
+CC-2025-19260,category,complex (referred),Complex,supplementary
+CC-2025-19285,category,urgent,Expedited,supplementary
+CC-2025-19297,closure_date,2025-06-03 00:00:00,,original fallback (supplementary blank)
+CC-2025-19324,category,normal,Standard,supplementary
+CC-2025-19367,category,periodic review,Review,supplementary
+CC-2025-19372,category,standard,Expedited,supplementary
+CC-2025-19374,category,app,Appeal,supplementary
+CC-2025-19454,district,Calder Central,Weybridge,supplementary
+CC-2025-19466,category,normal,Standard,supplementary
+CC-2025-19473,closure_date,2024-07-01 00:00:00,2025-09-07,supplementary
+CC-2025-19491,category,normal,Standard,supplementary
+CC-2025-19518,category,exp,Expedited,supplementary
+CC-2025-19533,category,12 month review,Review,supplementary
+CC-2025-19576,category,std.,Standard,supplementary
+CC-2025-19628,category,complex,Standard,supplementary
+CC-2025-19653,category,exp,Expedited,supplementary
+CC-2025-19675,district,Calder Central,Weybridge,supplementary
+CC-2025-19675,category,normal,Standard,supplementary
+CC-2025-19701,category,standard,Complex,supplementary
+CC-2025-19739,category,app,Appeal,supplementary
+CC-2025-19762,district,Northgate,Weybridge,supplementary
+CC-2025-19766,category,std,Standard,supplementary
+CC-2025-19789,category,cmplx,Complex,supplementary
+CC-2025-19831,category,complicated,Complex,supplementary
+CC-2025-19867,category,complex - multi agency,Complex,supplementary
+CC-2025-19883,closure_date,2024-07-01 00:00:00,2025-02-27,supplementary
+CC-2025-20048,district,Weybridge,Calder Central,supplementary
+CC-2025-20065,category,normal,Complex,supplementary
+CC-2025-20106,closure_date,2024-07-01 00:00:00,2025-11-27,supplementary
+CC-2025-20111,closure_date,2024-07-01 00:00:00,2025-11-09,supplementary
+CC-2025-20111,category,cmplx,Complex,supplementary
+CC-2025-20127,category,routine,Standard,supplementary
+CC-2025-20244,category,expedited - urgent,Expedited,supplementary
+CC-2025-20245,category,std,Expedited,supplementary
+CC-2025-20252,district,Weybridge,Calder Central,supplementary
+CC-2025-20330,district,Northgate,Weybridge,supplementary
+CC-2025-20358,category,app,Appeal,supplementary
+CC-2025-20400,category,review,Expedited,supplementary
+CC-2025-20407,closure_date,2024-07-01 00:00:00,2025-03-21,supplementary
+CC-2025-20421,category,standard,Review,supplementary
+CC-2025-20428,category,periodic review,Review,supplementary
+CC-2025-20435,category,standard - no issues,Standard,supplementary
+CC-2025-20520,district,Calder Central,Weybridge,supplementary
+CC-2025-20580,category,expedite,Expedited,supplementary
+CC-2025-20601,category,appeal,Expedited,supplementary
+CC-2025-20669,category,standard,Expedited,supplementary
+CC-2025-20693,closure_date,2024-07-01 00:00:00,2025-08-12,supplementary
+CC-2025-20734,district,Calder Central,Weybridge,supplementary
+CC-2025-20755,category,exp,Expedited,supplementary
+CC-2025-20785,category,rev,Review,supplementary
+CC-2025-20795,district,Calder Central,Weybridge,supplementary
+CC-2025-20843,district,Calder Central,Weybridge,supplementary
+CC-2025-20843,closure_date,2024-07-01 00:00:00,2025-10-07,supplementary
+CC-2025-20851,closure_date,2024-07-01 00:00:00,2025-12-15,supplementary
+CC-2025-20851,category,multi-agency,Complex,supplementary
+CC-2025-20853,category,std,Standard,supplementary
+CC-2025-20896,category,standard case,Standard,supplementary
+CC-2025-20903,category,fast track,Expedited,supplementary
+CC-2025-20951,category,normal,Standard,supplementary
+CC-2025-20997,category,standard - no issues,Standard,supplementary
+CC-2025-21010,category,complex case,Complex,supplementary
+CC-2025-21011,category,12 month review,Review,supplementary
+CC-2025-21059,district,Northgate,Weybridge,supplementary
+CC-2025-21069,closure_date,2024-07-01 00:00:00,2025-05-16,supplementary
+CC-2025-21088,category,std,Standard,supplementary
+CC-2025-21106,category,fast track,Expedited,supplementary
+CC-2025-21192,category,standard - no issues,Standard,supplementary
+CC-2025-21250,category,routine,Standard,supplementary
+CC-2025-21270,district,Calder Central,Weybridge,supplementary
+CC-2025-21277,category,standard,Complex,supplementary
+CC-2025-21289,district,Weybridge,Calder Central,supplementary
+CC-2025-21289,category,standard case,Standard,supplementary
+CC-2025-21299,category,std,Standard,supplementary
+CC-2025-21372,category,standard,Appeal,supplementary
+CC-2025-21395,category,std,Standard,supplementary
+CC-2025-21447,category,fast track,Complex,supplementary
+CC-2025-21449,category,standard - no issues,Complex,supplementary
+CC-2025-21509,category,normal,Standard,supplementary
+CC-2025-21536,category,standard,Complex,supplementary
+CC-2025-21600,category,periodic review,Review,supplementary
+CC-2025-21604,closure_date,2024-07-01 00:00:00,2025-10-24,supplementary
+CC-2025-21609,district,Weybridge,Calder Central,supplementary
+CC-2025-21613,category,rev,Review,supplementary
+CC-2025-21615,closure_date,2024-07-01 00:00:00,2025-03-05,supplementary
+CC-2025-21730,category,standard - no issues,Standard,supplementary
+CC-2025-21759,category,complicated,Complex,supplementary
+CC-2025-21780,closure_date,2024-07-01 00:00:00,2025-03-24,supplementary
+CC-2025-21793,category,expedited,Review,supplementary
+CC-2025-21830,category,standard,Review,supplementary
+CC-2025-21843,category,rev,Review,supplementary
+CC-2025-21850,category,standard,Appeal,supplementary
+CC-2025-21865,category,std,Standard,supplementary
+CC-2025-21866,category,appeals,Appeal,supplementary
+CC-2025-21918,category,standard,Review,supplementary
+CC-2025-21924,category,expedited - urgent,Expedited,supplementary
+CC-2025-21934,category,normal,Standard,supplementary
+CC-2025-21984,closure_date,2024-07-01 00:00:00,2025-12-01,supplementary
+CC-2025-21990,closure_date,2024-07-01 00:00:00,2025-03-02,supplementary
+CC-2025-21990,category,annual review,Review,supplementary
+CC-2025-22067,category,complex,Expedited,supplementary
+CC-2025-22082,closure_date,2024-07-01 00:00:00,2025-06-19,supplementary
+CC-2025-22099,category,complex case,Complex,supplementary
+CC-2025-22135,category,std.,Standard,supplementary
+CC-2025-22146,closure_date,2025-08-15 00:00:00,,original fallback (supplementary blank)
+CC-2025-22163,category,routine,Standard,supplementary
+CC-2025-22171,category,complex - multi agency,Complex,supplementary
+CC-2025-22171,category,complex - multi agency,Complex,supplementary
+CC-2025-22175,category,cmplx,Complex,supplementary
+CC-2025-22178,category,annual review,Review,supplementary
+CC-2025-22226,closure_date,2024-07-01 00:00:00,2025-09-21,supplementary
+CC-2025-22278,category,std.,Standard,supplementary
+CC-2025-22316,category,periodic review,Review,supplementary
+CC-2025-22337,category,multi-agency,Complex,supplementary
+CC-2025-22357,category,std.,Standard,supplementary
+CC-2025-22397,closure_date,2024-07-01 00:00:00,2025-04-16,supplementary
+CC-2025-22466,category,std.,Expedited,supplementary
+CC-2025-22481,closure_date,2024-07-01 00:00:00,2025-04-08,supplementary
+CC-2025-22481,category,complex case,Complex,supplementary
+CC-2025-22522,category,rev,Review,supplementary
+CC-2025-22525,category,complex (referred),Review,supplementary
+CC-2025-22527,closure_date,2025-05-13 00:00:00,,original fallback (supplementary blank)
+CC-2025-22550,category,complex - multi agency,Complex,supplementary
+CC-2025-22598,category,complicated,Complex,supplementary
+CC-2025-22660,category,standard - no issues,Standard,supplementary
+CC-2025-22673,category,standard,Appeal,supplementary
+CC-2025-22680,category,complex case,Complex,supplementary
+CC-2025-22688,district,Calder Central,Weybridge,supplementary
+CC-2025-22717,category,multi-agency,Complex,supplementary
+CC-2025-22731,category,std.,Standard,supplementary
+CC-2025-22750,category,std.,Standard,supplementary
+CC-2025-22760,district,Calder Central,Weybridge,supplementary
+CC-2025-22802,closure_date,2025-04-17 00:00:00,,original fallback (supplementary blank)
+CC-2025-22802,category,std.,Standard,supplementary
+CC-2025-22810,category,appeal,Complex,supplementary
+CC-2025-22844,category,normal,Standard,supplementary
+CC-2025-22860,category,complex (referred),Complex,supplementary
+CC-2025-22868,closure_date,2024-07-01 00:00:00,2025-12-25,supplementary
+CC-2025-22886,closure_date,2024-07-01 00:00:00,2025-09-21,supplementary
+CC-2025-23032,category,multi-agency,Complex,supplementary
+CC-2025-23047,category,annual review,Review,supplementary
+CC-2025-23056,category,complex (referred),Complex,supplementary
+CC-2025-23076,closure_date,2024-07-01 00:00:00,2025-09-07,supplementary
+CC-2025-23127,category,complex (referred),Complex,supplementary
+CC-2025-23173,category,std.,Standard,supplementary
+CC-2025-23180,category,complex (referred),Complex,supplementary
+CC-2025-23206,category,complicated,Complex,supplementary
+CC-2025-23276,closure_date,2025-06-10 00:00:00,,original fallback (supplementary blank)
+CC-2025-23276,category,appeal - panel,Appeal,supplementary
+CC-2025-23279,category,app,Appeal,supplementary
+CC-2025-23311,district,Northgate,Weybridge,supplementary
+CC-2025-23313,category,cmplx,Complex,supplementary
+CC-2025-23315,closure_date,2024-07-01 00:00:00,2025-03-31,supplementary
+CC-2025-23354,closure_date,2024-07-01 00:00:00,2025-06-27,supplementary
+CC-2025-23373,district,Northgate,Weybridge,supplementary
+CC-2025-23373,category,app,Appeal,supplementary
+CC-2025-23385,category,complicated,Complex,supplementary
+CC-2025-23483,district,Calder Central,Weybridge,supplementary
+CC-2025-23495,category,routine,Expedited,supplementary
+CC-2025-23520,category,complex,Standard,supplementary
+CC-2025-23522,category,routine,Standard,supplementary
+CC-2025-23545,district,Calder Central,Weybridge,supplementary
+CC-2025-23580,category,complex - multi agency,Complex,supplementary
+CC-2025-23598,category,complicated,Complex,supplementary
+CC-2025-23599,category,complex (referred),Expedited,supplementary
+CC-2025-23628,closure_date,2024-07-01 00:00:00,2025-06-04,supplementary
+CC-2025-23707,closure_date,2024-07-01 00:00:00,2025-09-02,supplementary
+CC-2025-23707,category,normal,Standard,supplementary
+CC-2025-23709,district,Weybridge,Calder Central,supplementary
+CC-2025-23711,category,std,Standard,supplementary
+CC-2025-23715,category,standard case,Standard,supplementary
+CC-2025-23723,category,complicated,Complex,supplementary
+CC-2025-23778,category,std,Review,supplementary
+CC-2025-23786,district,Northgate,Weybridge,supplementary
+CC-2025-23786,category,std.,Standard,supplementary
+CC-2025-24039,district,Weybridge,Calder Central,supplementary
+CC-2025-24039,category,multi-agency,Complex,supplementary
+CC-2025-24119,category,routine,Standard,supplementary
+CC-2025-24153,category,appeals,Appeal,supplementary
+CC-2025-24179,category,std,Standard,supplementary
